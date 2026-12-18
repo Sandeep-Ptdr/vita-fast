@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-emerald: #0f5132;
+  --color-cream: #fbf9f5;
+  --color-gold: #d4af37;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-emerald;
+  }
+}
